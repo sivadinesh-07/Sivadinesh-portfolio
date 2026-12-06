@@ -162,6 +162,15 @@ export const PROJECTS = [
 
 export const CERTIFICATIONS = [
     {
+        title: "AWS Certified Cloud Practitioner",
+        issuer: "AWS",
+        tag: "Cloud & Infrastructure",
+        icon: "fab fa-aws",
+        link: "#",
+        glowClass: "aws-card",
+        delay: 300
+    },
+    {
         title: "Java Programming",
         issuer: "NPTEL Certification",
         tag: "Programming Algorithms",
@@ -187,15 +196,6 @@ export const CERTIFICATIONS = [
         link: "#",
         glowClass: "test-card",
         delay: 200
-    },
-    {
-        title: "AWS Certified Cloud Practitioner",
-        issuer: "AWS",
-        tag: "Cloud & Infrastructure",
-        icon: "fab fa-aws",
-        link: "#",
-        glowClass: "aws-card",
-        delay: 300
     },
     {
         title: "Frontend Development",
