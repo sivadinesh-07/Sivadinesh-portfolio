@@ -189,8 +189,8 @@ export const CERTIFICATIONS = [
         delay: 200
     },
     {
-        title: "AWS Academy Cloud Foundations",
-        issuer: "AWS Academy",
+        title: "AWS Certified Cloud Practitioner",
+        issuer: "AWS",
         tag: "Cloud & Infrastructure",
         icon: "fab fa-aws",
         link: "#",
