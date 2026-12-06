@@ -107,6 +107,23 @@ export const JOURNEY_EDUCATION = [
 
 export const PROJECTS = [
     {
+        title: "Campus Connect Hub",
+        meta: "2026 | MERN STACK",
+        desc: "A centralized campus management platform to centralize activities, student services, and operations. Equipped with role-based dashboards for students, staff, and administrators to streamline management.",
+        image: "/assets/images/campus_connect_hub.png",
+        highlights: [
+            "Developed a responsive campus management platform to centralize activities, student services, and operations",
+            "Designed role-based dashboards for students, staff, and administrators to streamline management",
+            "Implemented modules for event management, campus communication, and student service requests"
+        ],
+        tech: ["MongoDB", "Express.js", "React", "Node.js"],
+        github: "https://github.com/sivadinesh-07",
+        demo: "#",
+        delay: 0,
+        fadeDirection: "fade-right",
+        alternating: false
+    },
+    {
         title: "Harness Fashion E-Commerce UI & Prototype",
         meta: "2025 | FIGMA & UI/UX",
         desc: "Designed high-fidelity UI screens and interactive prototypes for a modern fashion e-commerce platform. Features intuitive user flows for product discovery, product details, and shopping interactions with strict design consistency.",
@@ -120,9 +137,9 @@ export const PROJECTS = [
         github: "https://github.com/sivadinesh-07",
         demo: "#",
         isDesign: true,
-        delay: 0,
-        fadeDirection: "fade-right",
-        alternating: false
+        delay: 150,
+        fadeDirection: "fade-left",
+        alternating: true
     },
     {
         title: "Disaster Relief Coordination App",
@@ -133,23 +150,6 @@ export const PROJECTS = [
             "Developed a full-stack app to facilitate communication and information sharing during emergencies",
             "Integrated frontend and backend with RESTful APIs for seamless data exchange and efficient coordination",
             "Designed responsive interfaces for desktop, tablet, and mobile; used MongoDB for disaster data storage"
-        ],
-        tech: ["MongoDB", "Express.js", "React", "Node.js"],
-        github: "https://github.com/sivadinesh-07",
-        demo: "#",
-        delay: 200,
-        fadeDirection: "fade-left",
-        alternating: true
-    },
-    {
-        title: "Campus Connect Hub",
-        meta: "2026 | MERN STACK",
-        desc: "A centralized campus management platform to centralize activities, student services, and operations. Equipped with role-based dashboards for students, staff, and administrators to streamline management.",
-        image: "/assets/images/campus_connect_hub.png",
-        highlights: [
-            "Developed a responsive campus management platform to centralize activities, student services, and operations",
-            "Designed role-based dashboards for students, staff, and administrators to streamline management",
-            "Implemented modules for event management, campus communication, and student service requests"
         ],
         tech: ["MongoDB", "Express.js", "React", "Node.js"],
         github: "https://github.com/sivadinesh-07",
